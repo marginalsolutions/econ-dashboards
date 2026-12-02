@@ -1,10 +1,7 @@
 {
- "fetched_at": "2026-11-19T13:38:06Z",
+ "fetched_at": "2026-12-02T11:53:05Z",
  "series_count": 157,
  "failed": [
-  "USPBS",
-  "USREC",
-  "USTRADE",
   "VIXCLS",
   "W823RC1Q027SBEA"
  ],
@@ -20,7 +17,7 @@
   "A191RL1Q225SBEA": {
    "first": "1947-04-01",
    "last": "2026-07-01",
-   "last_value": 3.4,
+   "last_value": 4.3,
    "count": 318,
    "prev_value": 2.2,
    "source": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -91,10 +88,10 @@
   },
   "BOGMBASE": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 5449.8,
-   "count": 813,
-   "prev_value": 5411.6,
+   "last": "2026-10-01",
+   "last_value": 5460.2,
+   "count": 814,
+   "prev_value": 5449.8,
    "source": "https://fred.stlouisfed.org/series/BOGMBASE"
   },
   "BOPGSTB": {
@@ -124,9 +121,9 @@
   "BUSLOANS": {
    "first": "1947-01-01",
    "last": "2026-10-01",
-   "last_value": 2992.9104,
+   "last_value": 2995.7629,
    "count": 958,
-   "prev_value": 2959.0377,
+   "prev_value": 2967.644,
    "source": "https://fred.stlouisfed.org/series/BUSLOANS"
   },
   "CES0500000003": {
@@ -147,10 +144,10 @@
   },
   "CP": {
    "first": "1947-01-01",
-   "last": "2026-04-01",
-   "last_value": 4279.937,
-   "count": 318,
-   "prev_value": 3948.352,
+   "last": "2026-07-01",
+   "last_value": 4419.035,
+   "count": 319,
+   "prev_value": 4279.937,
    "source": "https://fred.stlouisfed.org/series/CP"
   },
   "CP0000DEM086NEST": {
@@ -203,10 +200,10 @@
   },
   "CPATAX": {
    "first": "1947-01-01",
-   "last": "2026-04-01",
-   "last_value": 3877.434,
-   "count": 318,
-   "prev_value": 3600.539,
+   "last": "2026-07-01",
+   "last_value": 4026.156,
+   "count": 319,
+   "prev_value": 3877.434,
    "source": "https://fred.stlouisfed.org/series/CPATAX"
   },
   "CPIAUCSL": {
@@ -227,82 +224,82 @@
   },
   "CSUSHPINSA": {
    "first": "1987-01-01",
-   "last": "2026-08-01",
-   "last_value": 336.741,
-   "count": 476,
-   "prev_value": 337.262,
+   "last": "2026-09-01",
+   "last_value": 335.754,
+   "count": 477,
+   "prev_value": 336.779,
    "source": "https://fred.stlouisfed.org/series/CSUSHPINSA"
   },
   "DGS10": {
    "first": "1962-01-02",
-   "last": "2026-11-17",
-   "last_value": 5.1,
-   "count": 16204,
-   "prev_value": 5.12,
+   "last": "2026-11-30",
+   "last_value": 4.93,
+   "count": 16212,
+   "prev_value": 4.94,
    "source": "https://fred.stlouisfed.org/series/DGS10"
   },
   "DGS2": {
    "first": "1976-06-01",
-   "last": "2026-11-17",
-   "last_value": 4.8,
-   "count": 12612,
-   "prev_value": 4.83,
+   "last": "2026-11-30",
+   "last_value": 4.74,
+   "count": 12620,
+   "prev_value": 4.69,
    "source": "https://fred.stlouisfed.org/series/DGS2"
   },
   "DGS30": {
    "first": "1977-02-15",
-   "last": "2026-11-17",
-   "last_value": 5.46,
-   "count": 12434,
-   "prev_value": 5.46,
+   "last": "2026-11-30",
+   "last_value": 5.31,
+   "count": 12442,
+   "prev_value": 5.33,
    "source": "https://fred.stlouisfed.org/series/DGS30"
   },
   "DJIA": {
-   "first": "2016-11-21",
-   "last": "2026-11-18",
-   "last_value": 50198.17,
+   "first": "2016-12-02",
+   "last": "2026-12-01",
+   "last_value": 50935.33,
    "count": 2512,
-   "prev_value": 50759.42,
+   "prev_value": 50823.73,
    "source": "https://fred.stlouisfed.org/series/DJIA"
   },
   "DRALACBS": {
    "first": "1985-01-01",
-   "last": "2026-04-01",
-   "last_value": 1.42,
-   "count": 166,
-   "prev_value": 1.45,
+   "last": "2026-07-01",
+   "last_value": 1.39,
+   "count": 167,
+   "prev_value": 1.42,
    "source": "https://fred.stlouisfed.org/series/DRALACBS"
   },
   "DRCCLACBS": {
    "first": "1991-01-01",
-   "last": "2026-04-01",
-   "last_value": 2.85,
-   "count": 142,
-   "prev_value": 2.91,
+   "last": "2026-07-01",
+   "last_value": 2.83,
+   "count": 143,
+   "prev_value": 2.85,
    "source": "https://fred.stlouisfed.org/series/DRCCLACBS"
   },
   "DRSFRMACBS": {
    "first": "1991-01-01",
-   "last": "2026-04-01",
-   "last_value": 1.86,
-   "count": 142,
-   "prev_value": 1.88,
+   "last": "2026-07-01",
+   "last_value": 1.81,
+   "count": 143,
+   "prev_value": 1.85,
    "source": "https://fred.stlouisfed.org/series/DRSFRMACBS"
   },
   "DSPIC96": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 18366.1,
-   "count": 813,
-   "prev_value": 18416.2,
+   "last": "2026-10-01",
+   "last_value": 18460.3,
+   "count": 814,
+   "prev_value": 18367.5,
    "source": "https://fred.stlouisfed.org/series/DSPIC96"
   },
   "DTWEXBGS": {
    "first": "2006-01-02",
-   "last": "2026-11-13",
-   "last_value": 122.6503,
-   "count": 5231,
-   "prev_value": 122.5433,
+   "last": "2026-11-27",
+   "last_value": 123.9881,
+   "count": 5240,
+   "prev_value": 124.1034,
    "source": "https://fred.stlouisfed.org/series/DTWEXBGS"
   },
   "EMRATIO": {
@@ -316,23 +313,23 @@
   "FDEFX": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 1233.234,
+   "last_value": 1232.183,
    "count": 319,
    "prev_value": 1189.93,
    "source": "https://fred.stlouisfed.org/series/FDEFX"
   },
   "FEDFUNDS": {
    "first": "1954-07-01",
-   "last": "2026-10-01",
+   "last": "2026-11-01",
    "last_value": 3.88,
-   "count": 868,
-   "prev_value": 3.75,
+   "count": 869,
+   "prev_value": 3.88,
    "source": "https://fred.stlouisfed.org/series/FEDFUNDS"
   },
   "FNDEFX": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 825.832,
+   "last_value": 825.447,
    "count": 319,
    "prev_value": 778.616,
    "source": "https://fred.stlouisfed.org/series/FNDEFX"
@@ -451,16 +448,16 @@
   },
   "GASREGW": {
    "first": "1990-08-20",
-   "last": "2026-11-16",
-   "last_value": 3.805,
-   "count": 1886,
-   "prev_value": 3.995,
+   "last": "2026-11-30",
+   "last_value": 3.505,
+   "count": 1888,
+   "prev_value": 3.642,
    "source": "https://fred.stlouisfed.org/series/GASREGW"
   },
   "GCE": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 5772.578,
+   "last_value": 5768.32,
    "count": 319,
    "prev_value": 5626.646,
    "source": "https://fred.stlouisfed.org/series/GCE"
@@ -468,7 +465,7 @@
   "GCEC1": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 4139.492,
+   "last_value": 4143.258,
    "count": 319,
    "prev_value": 4086.608,
    "source": "https://fred.stlouisfed.org/series/GCEC1"
@@ -476,7 +473,7 @@
   "GDP": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 33010.036,
+   "last_value": 33056.203,
    "count": 319,
    "prev_value": 32563.03,
    "source": "https://fred.stlouisfed.org/series/GDP"
@@ -484,7 +481,7 @@
   "GDPC1": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 24611.077,
+   "last_value": 24665.201,
    "count": 319,
    "prev_value": 24408.011,
    "source": "https://fred.stlouisfed.org/series/GDPC1"
@@ -508,7 +505,7 @@
   "GPDI": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 6141.723,
+   "last_value": 6162.589,
    "count": 319,
    "prev_value": 5823.469,
    "source": "https://fred.stlouisfed.org/series/GPDI"
@@ -516,17 +513,17 @@
   "GPDIC1": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 4824.519,
+   "last_value": 4854.568,
    "count": 319,
    "prev_value": 4615.141,
    "source": "https://fred.stlouisfed.org/series/GPDIC1"
   },
   "HDTGPDUSQ163N": {
    "first": "2005-01-01",
-   "last": "2026-01-01",
-   "last_value": 66.576404931,
-   "count": 85,
-   "prev_value": 69.9016107316,
+   "last": "2026-04-01",
+   "last_value": 67.5662727287,
+   "count": 86,
+   "prev_value": 66.714022611,
    "source": "https://fred.stlouisfed.org/series/HDTGPDUSQ163N"
   },
   "HOUST": {
@@ -539,26 +536,26 @@
   },
   "ICSA": {
    "first": "1967-01-07",
-   "last": "2026-11-07",
-   "last_value": 200000.0,
-   "count": 3123,
-   "prev_value": 191000.0,
+   "last": "2026-11-21",
+   "last_value": 189000.0,
+   "count": 3125,
+   "prev_value": 202000.0,
    "source": "https://fred.stlouisfed.org/series/ICSA"
   },
   "INDPRO": {
    "first": "1919-01-01",
    "last": "2026-10-01",
-   "last_value": 103.3954,
+   "last_value": 102.2421,
    "count": 1294,
-   "prev_value": 103.8458,
+   "prev_value": 102.6785,
    "source": "https://fred.stlouisfed.org/series/INDPRO"
   },
   "IPMAN": {
    "first": "1972-01-01",
    "last": "2026-10-01",
-   "last_value": 99.7246,
+   "last_value": 101.7173,
    "count": 658,
-   "prev_value": 99.4528,
+   "prev_value": 101.4384,
    "source": "https://fred.stlouisfed.org/series/IPMAN"
   },
   "ISRATIO": {
@@ -571,10 +568,10 @@
   },
   "JTSJOL": {
    "first": "2000-12-01",
-   "last": "2026-09-01",
-   "last_value": 7523.0,
-   "count": 310,
-   "prev_value": 7190.0,
+   "last": "2026-10-01",
+   "last_value": 7739.0,
+   "count": 311,
+   "prev_value": 7525.0,
    "source": "https://fred.stlouisfed.org/series/JTSJOL"
   },
   "LES1252881600Q": {
@@ -811,24 +808,24 @@
   },
   "M1SL": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 20061.2,
-   "count": 813,
-   "prev_value": 19967.3,
+   "last": "2026-10-01",
+   "last_value": 20166.9,
+   "count": 814,
+   "prev_value": 20061.7,
    "source": "https://fred.stlouisfed.org/series/M1SL"
   },
   "M2SL": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 23413.9,
-   "count": 813,
-   "prev_value": 23300.9,
+   "last": "2026-10-01",
+   "last_value": 23532.8,
+   "count": 814,
+   "prev_value": 23414.3,
    "source": "https://fred.stlouisfed.org/series/M2SL"
   },
   "M2V": {
    "first": "1959-01-01",
    "last": "2026-07-01",
-   "last_value": 1.417,
+   "last_value": 1.419,
    "count": 271,
    "prev_value": 1.42,
    "source": "https://fred.stlouisfed.org/series/M2V"
@@ -851,10 +848,10 @@
   },
   "MORTGAGE30US": {
    "first": "1971-04-02",
-   "last": "2026-11-12",
-   "last_value": 7.11,
-   "count": 2903,
-   "prev_value": 7.18,
+   "last": "2026-11-25",
+   "last_value": 7.21,
+   "count": 2905,
+   "prev_value": 7.28,
    "source": "https://fred.stlouisfed.org/series/MORTGAGE30US"
   },
   "MSPUS": {
@@ -891,16 +888,16 @@
   },
   "NASDAQCOM": {
    "first": "1971-02-05",
-   "last": "2026-11-18",
-   "last_value": 24429.88,
-   "count": 14066,
-   "prev_value": 24328.38,
+   "last": "2026-12-01",
+   "last_value": 24800.05,
+   "count": 14074,
+   "prev_value": 24479.21,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   "NETEXC": {
    "first": "1970-01-01",
    "last": "2026-07-01",
-   "last_value": -1320.337,
+   "last_value": -1313.373,
    "count": 227,
    "prev_value": -1099.295,
    "source": "https://fred.stlouisfed.org/series/NETEXC"
@@ -908,7 +905,7 @@
   "NETEXP": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": -1217.09,
+   "last_value": -1210.415,
    "count": 319,
    "prev_value": -880.263,
    "source": "https://fred.stlouisfed.org/series/NETEXP"
@@ -940,23 +937,23 @@
   "PCDG": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 2417.153,
+   "last_value": 2428.462,
    "count": 319,
    "prev_value": 2390.771,
    "source": "https://fred.stlouisfed.org/series/PCDG"
   },
   "PCE": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 22452.8,
-   "count": 813,
-   "prev_value": 22339.7,
+   "last": "2026-10-01",
+   "last_value": 22562.2,
+   "count": 814,
+   "prev_value": 22498.3,
    "source": "https://fred.stlouisfed.org/series/PCE"
   },
   "PCEC": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 22312.825,
+   "last_value": 22335.709,
    "count": 319,
    "prev_value": 21993.177,
    "source": "https://fred.stlouisfed.org/series/PCEC"
@@ -964,31 +961,31 @@
   "PCECC96": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 16944.918,
+   "last_value": 16960.654,
    "count": 319,
    "prev_value": 16788.685,
    "source": "https://fred.stlouisfed.org/series/PCECC96"
   },
   "PCEPI": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 132.257,
-   "count": 813,
-   "prev_value": 131.611,
+   "last": "2026-10-01",
+   "last_value": 132.703,
+   "count": 814,
+   "prev_value": 132.283,
    "source": "https://fred.stlouisfed.org/series/PCEPI"
   },
   "PCEPILFE": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 130.902,
-   "count": 813,
-   "prev_value": 130.489,
+   "last": "2026-10-01",
+   "last_value": 131.312,
+   "count": 814,
+   "prev_value": 130.929,
    "source": "https://fred.stlouisfed.org/series/PCEPILFE"
   },
   "PCESV": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 15391.326,
+   "last_value": 15385.703,
    "count": 319,
    "prev_value": 15131.804,
    "source": "https://fred.stlouisfed.org/series/PCESV"
@@ -996,7 +993,7 @@
   "PCND": {
    "first": "1947-01-01",
    "last": "2026-07-01",
-   "last_value": 4504.346,
+   "last_value": 4521.544,
    "count": 319,
    "prev_value": 4470.603,
    "source": "https://fred.stlouisfed.org/series/PCND"
@@ -1004,7 +1001,7 @@
   "PERMIT": {
    "first": "1960-01-01",
    "last": "2026-10-01",
-   "last_value": 1295.0,
+   "last_value": 1297.0,
    "count": 802,
    "prev_value": 1398.0,
    "source": "https://fred.stlouisfed.org/series/PERMIT"
@@ -1019,10 +1016,10 @@
   },
   "PSAVERT": {
    "first": "1959-01-01",
-   "last": "2026-09-01",
-   "last_value": 3.8,
-   "count": 813,
-   "prev_value": 4.0,
+   "last": "2026-10-01",
+   "last_value": 4.1,
+   "count": 814,
+   "prev_value": 3.6,
    "source": "https://fred.stlouisfed.org/series/PSAVERT"
   },
   "REVOLSL": {
@@ -1066,35 +1063,35 @@
    "source": "https://fred.stlouisfed.org/series/SAHMREALTIME"
   },
   "SP500": {
-   "first": "2016-11-21",
-   "last": "2026-11-18",
-   "last_value": 7323.63,
+   "first": "2016-12-01",
+   "last": "2026-11-30",
+   "last_value": 7344.73,
    "count": 2512,
-   "prev_value": 7340.53,
+   "prev_value": 7297.49,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   "T10Y2Y": {
    "first": "1976-06-01",
-   "last": "2026-11-18",
-   "last_value": 0.27,
-   "count": 12613,
-   "prev_value": 0.3,
+   "last": "2026-11-30",
+   "last_value": 0.19,
+   "count": 12620,
+   "prev_value": 0.25,
    "source": "https://fred.stlouisfed.org/series/T10Y2Y"
   },
   "T10Y3M": {
    "first": "1982-01-04",
-   "last": "2026-11-18",
-   "last_value": 0.73,
-   "count": 11222,
-   "prev_value": 0.77,
+   "last": "2026-11-30",
+   "last_value": 0.61,
+   "count": 11229,
+   "prev_value": 0.59,
    "source": "https://fred.stlouisfed.org/series/T10Y3M"
   },
   "TCU": {
    "first": "1967-01-01",
    "last": "2026-10-01",
-   "last_value": 76.3633,
+   "last_value": 76.7608,
    "count": 718,
-   "prev_value": 76.7729,
+   "prev_value": 77.1966,
    "source": "https://fred.stlouisfed.org/series/TCU"
   },
   "TDSP": {
@@ -1163,10 +1160,10 @@
   },
   "UMCSENT": {
    "first": "1952-11-01",
-   "last": "2026-09-01",
-   "last_value": 48.1,
-   "count": 677,
-   "prev_value": 51.7,
+   "last": "2026-10-01",
+   "last_value": 48.0,
+   "count": 678,
+   "prev_value": 48.1,
    "source": "https://fred.stlouisfed.org/series/UMCSENT"
   },
   "UNRATE": {
@@ -1231,17 +1228,15 @@
    "last_value": 22604.0,
    "count": 1054,
    "prev_value": 22534.0,
-   "source": "https://fred.stlouisfed.org/series/USPBS",
-   "stale": true
+   "source": "https://fred.stlouisfed.org/series/USPBS"
   },
   "USREC": {
    "first": "1854-12-01",
-   "last": "2026-10-01",
+   "last": "2026-11-01",
    "last_value": 0.0,
-   "count": 2063,
+   "count": 2064,
    "prev_value": 0.0,
-   "source": "https://fred.stlouisfed.org/series/USREC",
-   "stale": true
+   "source": "https://fred.stlouisfed.org/series/USREC"
   },
   "USTRADE": {
    "first": "1939-01-01",
@@ -1249,8 +1244,7 @@
    "last_value": 15501.3,
    "count": 1054,
    "prev_value": 15495.3,
-   "source": "https://fred.stlouisfed.org/series/USTRADE",
-   "stale": true
+   "source": "https://fred.stlouisfed.org/series/USTRADE"
   },
   "VIXCLS": {
    "first": "1990-01-02",
